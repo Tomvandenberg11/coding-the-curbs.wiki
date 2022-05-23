@@ -1,5 +1,3 @@
-# Debriefing
-
 ## Contactgegevens
 * Contactpersoon: Iskandar Tange
 * Adres: Tt. Vasumweg 95, 1033SG Amsterdam
