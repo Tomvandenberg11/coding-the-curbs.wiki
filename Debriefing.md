@@ -27,4 +27,10 @@ Chauffeurs die gebruik maken van een parkeerplaats. Inwoners van de grote steden
 ## Relatie met andere projecten
 Fronteer Future Mobility Network
 
+## Vragen opdrachtgever
+Content die we kunnen gebruiken? data/foto's
+Demonstratie app die ze al hebben
+Hebben jullie een stijlgids?
+Wat wordt er verwacht van ons?
+
 ## Feedback opdrachtgever
