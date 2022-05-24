@@ -28,19 +28,19 @@ Chauffeurs die gebruik maken van een parkeerplaats. Inwoners van de grote steden
 Fronteer Future Mobility Network
 
 ## Vragen opdrachtgever
-- Content die we kunnen gebruiken? data/foto's
+### Content die we kunnen gebruiken? data/foto's
 
 API komt misschien eraan, maar als deze niet beschikbaar is kunnen we de data faken.
 
-- Demonstratie app die ze al hebben
+### Demonstratie app die ze al hebben
 
 Hebben we gekregen, maar deze is meer gericht op mensen met een account.
 
-- Hebben jullie een stijlgids?
+### Hebben jullie een stijlgids?
 
 Deze wordt gemaild.
 
-- Wat wordt er verwacht van ons?
+### Wat wordt er verwacht van ons?
 
 Een werkende responsive applicatie waarbij bedrijven/ondernemers/laden-lossers die bij een smartplek aankomen kunnen reserveren en/of kijken wie er gereserveerd hebben. Reservering met kenteken en e-mail. Maker van reservering krijgt email en reservering wordt naar database gezet. Een simpele interface. Bedenken welke conflicten er kunnen ontstaan (mensen die tegelijk boeken, mensen die willen kloten). Eventueel een nieuw ontwerp voor het bord. Goed documenteren waarom we bepaalde keuze's gemaakt hebben.
 
@@ -51,3 +51,4 @@ Uit de API:
 - TIMESTAMP
 
 ## Feedback opdrachtgever
+
