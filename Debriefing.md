@@ -19,7 +19,7 @@ Effectief gebruik maken van de beperkte ruimte in de grote steden.
 Ontwerp / Prototype / Applicatie
 
 ## Randvoorwaarden
-Weten we nog niet
+Een prototype opleveren. Eventueel live zetten.
 
 ## Gebruikers van het eindresultaat
 Chauffeurs die gebruik maken van een parkeerplaats. Inwoners van de grote steden
