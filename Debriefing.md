@@ -22,7 +22,7 @@ Ontwerp / Prototype / Applicatie
 Een prototype opleveren. Eventueel live zetten.
 
 ## Gebruikers van het eindresultaat
-Chauffeurs die gebruik maken van een parkeerplaats. Inwoners van de grote steden
+Chauffeurs die gebruik maken van een parkeerplaats. Bedrijven die de planning maken voor de chauffeurs.
 
 ## Relatie met andere projecten
 Fronteer Future Mobility Network
