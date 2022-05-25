@@ -13,8 +13,3 @@ Jan wil zijn auto parkeren om zijn Ikea kast uit te laden, hij ziet een smartzon
 
 ### Je geen QR-Code kan scannen?
 Een link naar de website die je gebruiker in zijn adresbalk kan invullen
-
-### 
-Dan heb je pech :)
-
-### 
