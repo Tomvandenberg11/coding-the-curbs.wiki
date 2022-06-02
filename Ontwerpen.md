@@ -14,5 +14,8 @@ Een kaart waar de gebruiker interactief kan zien of een smartzone vol is of niet
 
 
 Ideeën: 
+
 camera die kenteken checkt of hij geregistreerd is. Als dit niet zo is dan krijgt het kenteken een boete.
+
+kenteken alleen invoeren. die komt dan in een database die de handhavers kunnen checken. Dan hoef je ook geen email in te voeren.
 
