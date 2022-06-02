@@ -9,3 +9,6 @@
 <img width="264" alt="Schermafbeelding 2022-06-01 om 10 22 43" src="https://user-images.githubusercontent.com/70572501/171360640-6fa3f34b-c740-4bd7-8235-ae9776f37507.png">
 
 
+Prototype 2:
+Een kaart waar de gebruiker interactief kan zien of een smartzone vol is of niet. Als de smartzone beschikbaar is kan je direct reserveren. Een gebruiker moeten in de buurt van de zone zijn om een reservering te maken.
+
