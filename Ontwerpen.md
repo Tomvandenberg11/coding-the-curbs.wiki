@@ -12,3 +12,7 @@
 Prototype 2:
 Een kaart waar de gebruiker interactief kan zien of een smartzone vol is of niet. Als de smartzone beschikbaar is kan je direct reserveren. Een gebruiker moeten in de buurt van de zone zijn om een reservering te maken.
 
+
+Ideeën: 
+camera die kenteken checkt of hij geregistreerd is. Als dit niet zo is dan krijgt het kenteken een boete.
+
