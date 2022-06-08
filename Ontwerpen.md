@@ -19,3 +19,4 @@ camera die kenteken checkt of hij geregistreerd is. Als dit niet zo is dan krijg
 
 kenteken alleen invoeren. die komt dan in een database die de handhavers kunnen checken. Dan hoef je ook geen email in te voeren.
 
+Op de kaart een plek reseveren, krijgt scan op de app & die kan je op plek scannen. Dan gaan er paaltjes open
