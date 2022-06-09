@@ -1,13 +1,18 @@
-Waarom zou een gebruiker de QR-code gebruiken als hij aankomt bij een smart zone, en waarom zou de gebruiker daar niet gewoon gaan staan?
-Waarom zou een gebruiker de QR-code scannen als de smart zone al gereserveerd is?
-Waarom zou een gebruiker voor later willen reserveren als de gebruiker al bij de smart zone staat?
-Wordt de straat niet juist voller als er gebruikers zijn die geen reservering hebben?
-Wat je doel met ons prototype? En moeten we ons houden aan de user story?
-Heb je al resultaten van de test in Utrecht?
-Is het niet handiger om een sms te sturen voor verificatie?
+- Waarom zou een gebruiker de QR-code gebruiken als hij aankomt bij een smart zone, en waarom zou de gebruiker daar niet gewoon gaan staan? 
 
-Dagje meerijden met een chauffeur?
+De Smart Zone is alleen te gebruiken middels ons reserveringssysteem of via een aanmelding met de QR code. De reden hiervoor is dat we gebruikers naar ons platform willen trekken, en belangrijker nog: zorgen dat aanmelden & reserveren het nieuwe normaal wordt voor laden en lossen. In de toekomst zal handhaving ook optreden tegen misbruik van de Smart Zone > partijen zonder reservering krijgen dan een bekeuring. 
 
-Andere prototypes maken?
+- Waarom zou een gebruiker de QR-code scannen als de smart zone al gereserveerd is? 
 
-Code voor verifiëren van QR code
+Als de Smart Zone al gereserveerd is, zal de gebruiker de QR code niet zo snel scannen, maar op zoek gaan naar een andere plek. We hopen natuurlijk wel dat deze persoon naar onze website zal gaan zodat ie kan opzoeken hoe hij mee doet aan het systeem. 
+
+- Waarom zou een gebruiker voor later willen reserveren als de gebruiker al bij de smart zone staat? 
+
+In principe zal dat eigenlijk niet zo snel gebeuren, als de gebruiker aankomt zal hij meestal direct willen laden en lossen. Maar ik vind het wel interessant om deze feature in het aanmeld systeem te hebben. Dat zorgt er namelijk voor dat de gebruiker getriggerd wordt doordat hij ziet dat ie kan reserveren. 
+- Wordt de straat niet juist voller als er gebruikers zijn die geen reservering hebben?
+
+In principe is ons doel juist dat de straat minder druk wordt, omdat we de piekmomenten afvlakken met de reserveringen. 
+- Wat je doel met ons prototype? En moeten we ons houden aan de user story?
+
+Het idee van de prototype is dat we dat wellicht in de toekomst kunnen gebruiken tijdens deze pilot. Wat voor ideeën hadden jullie qua user story?
+
