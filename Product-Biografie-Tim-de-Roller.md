@@ -3,56 +3,56 @@ _In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je sch
 # Week 1
 Wat heb ik gedaan deze week?
 
-Proces
+Proces:
 
-Iteraties
+Iteraties:
 
-Werkwijze en de planning
+Werkwijze en de planning:
 
-Schetsen & testen
+Schetsen & testen:
 
 # Week 2
 Wat heb ik gedaan deze week?
 
-Proces
+Proces:
 
-Iteraties
+Iteraties:
 
-Werkwijze en de planning
+Werkwijze en de planning:
 
-Schetsen & testen
+Schetsen & testen:
 
 # Week 3
 Wat heb ik gedaan deze week?
 
-Proces
+Proces:
 
-Iteraties
+Iteraties:
 
-Werkwijze en de planning
+Werkwijze en de planning:
 
-Schetsen & testen
+Schetsen & testen:
 
 # Week 4
 Wat heb ik gedaan deze week?
 
-Proces
+Proces:
 
-Iteraties
+Iteraties:
 
-Werkwijze en de planning
+Werkwijze en de planning:
 
-Schetsen & testen
+Schetsen & testen:
 
 # Week 5
 Wat heb ik gedaan deze week?
 
-Proces
+Proces:
 
-Iteraties
+Iteraties:
 
-Werkwijze en de planning
+Werkwijze en de planning:
 
-Schetsen & testen
+Schetsen & testen:
 
 
