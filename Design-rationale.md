@@ -1,1 +1,6 @@
-aa
+- [[Job stories]]
+- [[Requirements list]]
+- [[Coding standards]]
+- [[Ontwerpen]]
+- [[Vragen opdrachtgever]]
+- [[Feedback]]
