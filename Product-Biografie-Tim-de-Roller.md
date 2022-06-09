@@ -5,8 +5,6 @@ _In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je sch
 
 Proces:
 
-Iteraties:
-
 Werkwijze en de planning:
 
 Schetsen & testen:
