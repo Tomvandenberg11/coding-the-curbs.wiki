@@ -5,6 +5,7 @@
 Design rationale
 - [[Job stories, Requirements list]]
 - [[Ontwerpen]]
+- [[Vragen opdrachtgever]]
 - [[Feedback]]
 
 Product Biografie
