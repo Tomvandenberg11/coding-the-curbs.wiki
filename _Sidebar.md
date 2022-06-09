@@ -8,6 +8,7 @@
 - [[Job stories]]
 - [[Requirements list]]
 - [[Coding standards]]
+- [[Database]]
 - [[Ontwerpen]]
 - [[Vragen opdrachtgever]]
 - [[Feedback]]
