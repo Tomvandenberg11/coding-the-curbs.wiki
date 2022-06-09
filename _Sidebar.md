@@ -2,11 +2,10 @@
 
 [[Debriefing]]
 
-[[Job stories, Requirements list]]
-
-[[Ontwerpen]]
-
-[[Feedback]]
+Design rationale
+- [[Job stories, Requirements list]]
+- [[Ontwerpen]]
+- [[Feedback]]
 
 Product Biografie
 - [[Product Biografie Fabian Vis]]
