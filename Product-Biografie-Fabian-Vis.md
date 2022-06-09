@@ -1,58 +1,61 @@
 _In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook als je in een team werkt._
 
 # Week 1
-Wat heb ik gedaan deze week?
+## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
+Week 1 stond in het teken van op bezoek gaan bij de opdrachtgever van Coding the Curbs. Allereerst begonnen we met het maken van een debriefing. Dit om in kaart te brengen wat er van ons verwacht word en hoe het bedrijf in elkaar zit. Ook hebben we een kleine opzet gemaakt met vragen die we aan de opdrachtgever zouden willen stellen. Nadat we de debriefing gedaan hebben zijn we langs geweest bij Fronteer. Hier hebben we samen met Iskandar de opdracht besproken en antwoord gekregen op onze vragen. Dag 2 en 3 stonden in het teken van  de eerste versie maken van het prototype. We begonnen met allemaal individueel een ontwerp maken. We zorgde ervoor dat we niet bij elkaar afkeken voor inspiratie zodat we alle vier een verschillend ontwerp kregen. Daarna hebben we alle goede features in 1 ontwerp gedaan en zijn we begonnen met het prototype maken. Woensdag hadden we ook nog een gesprek met onze coach Robert om alles even op een rijtje te zetten. 
 
-Iteraties:
+### Werkwijze en de planning:
+Ik heb de debriefing geschreven, een vragenlijst opgesteld, ontwerpen en wireflows gemaakt en mee gecodeerd aan de vormgeving van het prototype.
 
-Werkwijze en de planning:
+### Schetsen & testen:
 
-Schetsen & testen:
+<img width="825" alt="Schermafbeelding 2022-06-09 om 12 17 53" src="https://user-images.githubusercontent.com/70572501/172824552-6907f300-c0c8-4b95-ba99-5031872ac38f.png">
+
 
 # Week 2
-Wat heb ik gedaan deze week?
+## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 
-Iteraties:
+### Iteraties:
 
-Werkwijze en de planning:
+### Werkwijze en de planning:
 
-Schetsen & testen:
+### Schetsen & testen:
 
 # Week 3
-Wat heb ik gedaan deze week?
+## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 
-Iteraties:
+### Iteraties:
 
-Werkwijze en de planning:
+### Werkwijze en de planning:
 
-Schetsen & testen:
+### Schetsen & testen:
 
 # Week 4
-Wat heb ik gedaan deze week?
+## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 
-Iteraties:
+### Iteraties:
 
-Werkwijze en de planning:
+### Werkwijze en de planning:
 
-Schetsen & testen:
+### Schetsen & testen:
 
 # Week 5
-Wat heb ik gedaan deze week?
+## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 
-Iteraties:
+### Iteraties:
 
-Werkwijze en de planning:
+### Werkwijze en de planning:
 
-Schetsen & testen:
+### Schetsen & testen:
 
 
