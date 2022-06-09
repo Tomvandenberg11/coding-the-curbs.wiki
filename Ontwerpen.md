@@ -1,3 +1,4 @@
+# Schetsen week 1
 ![gangang](https://user-images.githubusercontent.com/43068118/171358839-52e108a3-807a-4644-9662-4a2d3c2efa1a.png)
 
 ![Artboard 1](https://user-images.githubusercontent.com/30145681/171359903-131c3713-5ef1-45d2-b75f-ffaeecae2dbd.png)
@@ -7,6 +8,10 @@
 <img width="266" alt="Schermafbeelding 2022-06-01 om 10 22 21" src="https://user-images.githubusercontent.com/70572501/171360555-76b31d2a-3509-4882-9dfa-a0301c1fd236.png">
 
 <img width="264" alt="Schermafbeelding 2022-06-01 om 10 22 43" src="https://user-images.githubusercontent.com/70572501/171360640-6fa3f34b-c740-4bd7-8235-ae9776f37507.png">
+
+# Ontwerp week 2
+![image](https://user-images.githubusercontent.com/30145681/172823452-5f0591c2-498e-43c3-aa18-2f1dc1d179d8.png)
+
 
 
 Prototype 2:
