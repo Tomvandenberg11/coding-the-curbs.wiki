@@ -1,1 +1,1 @@
-Hallo
+Welkom bij de wiki van coding the curbs!
