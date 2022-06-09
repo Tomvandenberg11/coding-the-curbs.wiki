@@ -10,12 +10,9 @@
 ![image](https://user-images.githubusercontent.com/30145681/172823722-e2059bc2-4484-409d-9698-0a0ceb23832d.png)
 ![image](https://user-images.githubusercontent.com/30145681/172823798-4516bbba-817a-4d3b-8a39-2ca4c26a0017.png)
 
+## Ideeën: 
 
-Prototype 2:
 Een kaart waar de gebruiker interactief kan zien of een smartzone vol is of niet. Als de smartzone beschikbaar is kan je direct reserveren. Een gebruiker moeten in de buurt van de zone zijn om een reservering te maken.
-
-
-Ideeën: 
 
 camera die kenteken checkt of hij geregistreerd is. Als dit niet zo is dan krijgt het kenteken een boete.
 
