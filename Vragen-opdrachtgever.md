@@ -1,3 +1,14 @@
+# Vragen week 1
+
+Wat vind je van de ontwerpen?
+
+Mist er nog wat aan de ontwerpen qua features?
+
+Is er al wat bekend over de API of is het beter dat we de data gewoon faken?
+
+Moeten wij ons houden aan de stijl gids of mogen we ook experimenteren met het ontwerp? (layout niet qua fonts en kleuren)
+
+# Vragen week 2
 - Waarom zou een gebruiker de QR-code gebruiken als hij aankomt bij een smart zone, en waarom zou de gebruiker daar niet gewoon gaan staan? 
 
 De Smart Zone is alleen te gebruiken middels ons reserveringssysteem of via een aanmelding met de QR code. De reden hiervoor is dat we gebruikers naar ons platform willen trekken, en belangrijker nog: zorgen dat aanmelden & reserveren het nieuwe normaal wordt voor laden en lossen. In de toekomst zal handhaving ook optreden tegen misbruik van de Smart Zone > partijen zonder reservering krijgen dan een bekeuring. 
@@ -15,4 +26,3 @@ In principe is ons doel juist dat de straat minder druk wordt, omdat we de piekm
 - Wat je doel met ons prototype? En moeten we ons houden aan de user story?
 
 Het idee van de prototype is dat we dat wellicht in de toekomst kunnen gebruiken tijdens deze pilot. Wat voor ideeën hadden jullie qua user story?
-
