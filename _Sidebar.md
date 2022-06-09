@@ -4,7 +4,7 @@
 
 [Planning](https://github.com/Tomvandenberg11/coding-the-curbs/projects/1)
 
-Design rationale
+[[Design rationale]]
 - [[Job stories]]
 - [[Requirements list]]
 - [[Coding standards]]
