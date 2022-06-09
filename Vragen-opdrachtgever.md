@@ -26,3 +26,12 @@ In principe is ons doel juist dat de straat minder druk wordt, omdat we de piekm
 - Wat je doel met ons prototype? En moeten we ons houden aan de user story?
 
 Het idee van de prototype is dat we dat wellicht in de toekomst kunnen gebruiken tijdens deze pilot. Wat voor ideeën hadden jullie qua user story?
+
+
+# Vragen week 3
+
+Is de use case echt alleen voor vrachtwagen chauffeurs en busjes die op de laad en los plekken staan of is het ook voor gebruikers die met hun auto even iets komen laden lossen.
+
+Is het een idee dat er een map geïmplementeerd word waarop de gebruiker kan zien of een zone vol is of niet.
+
+ 
