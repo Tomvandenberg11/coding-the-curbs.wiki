@@ -27,7 +27,7 @@ Ik heb de debriefing geschreven, een vragenlijst opgesteld, ontwerpen en wireflo
 
 # Week 3
 ## Wat heb ik gedaan deze week?
-
+Minimale hoeveelheid checkboxes checked fixed. Responsiveness fixed. melding wanneer er meer dan 2 checkboxes checked zijn gemaakt.
 ### Proces:
 
 ### Iteraties:
