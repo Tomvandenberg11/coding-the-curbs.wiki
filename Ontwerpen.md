@@ -12,7 +12,8 @@
 
 #Ontwerp week 3 
 ![image](https://user-images.githubusercontent.com/30145681/172856827-01794cbf-26af-4938-9408-f406ca7a7e23.png)
-
+![image](https://user-images.githubusercontent.com/30145681/172862199-78c0109f-2ca3-4e79-9493-d47d1e49497f.png)
+![image](https://user-images.githubusercontent.com/30145681/172862254-e68bda4e-e9bd-4cef-ab27-1e7ec3c919fd.png)
 
 ## Ideeën: 
 
