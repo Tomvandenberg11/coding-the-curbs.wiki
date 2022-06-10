@@ -30,8 +30,25 @@ Het idee van de prototype is dat we dat wellicht in de toekomst kunnen gebruiken
 
 # Vragen week 3
 
-Is de use case echt alleen voor vrachtwagen chauffeurs en busjes die op de laad en los plekken staan of is het ook voor gebruikers die met hun auto even iets komen laden lossen.
+* Is de use case echt alleen voor vrachtwagen chauffeurs en busjes die op de laad en los plekken staan of is het ook voor gebruikers die met hun auto even iets komen laden lossen.
 
-Is het een idee dat er een map geïmplementeerd word waarop de gebruiker kan zien of een zone vol is of niet.
+Alleen voor vrachtwagen chauffeurs en busjes dus niet voor particulier.
 
+
+* Is het een idee dat er een map geïmplementeerd word waarop de gebruiker kan zien of een zone vol is of niet.
+
+Kan een goed idee zijn. Zou bij de flow toegevoegd kunnen worden.
+
+reserveer tot 10:30 ipv vanaf 10:13. Dus eigenlijk afronden van de getallen.
+1 malig een verificatie code geven.
+
+links een kopjes met smartzone keuzes. selecteer een smartzone.
+
+Er bestaat al een app met een map en een smartzone reserveren.
+
+Er zijn twee type personen: 1tje die on the spot reserveert: Wij hebben de user journey van deze persoon. De tweede persoon heeft thuis gereserveerd en de route al gepland.
+
+Tapje met scannen en dan een userflow met het scannen van de map. Welkoms pagina standaard.
+
+Kregen als feedback dat we goede vragen stellen en hij vond het fijn dat we mee denken.
  
