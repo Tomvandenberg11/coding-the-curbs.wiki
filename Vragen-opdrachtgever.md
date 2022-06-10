@@ -51,4 +51,6 @@ Er zijn twee type personen: 1tje die on the spot reserveert: Wij hebben de user 
 Tapje met scannen en dan een userflow met het scannen van de map. Welkoms pagina standaard.
 
 Kregen als feedback dat we goede vragen stellen en hij vond het fijn dat we mee denken.
+
+We hebben de opdrachtgever aan het denken gezet hoe de app makkelijker kon en of de app uberhaupt nodig is.
  
