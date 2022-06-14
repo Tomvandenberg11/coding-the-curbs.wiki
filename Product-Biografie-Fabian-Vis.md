@@ -39,7 +39,7 @@ Ook veel andere kleine bugfixes enzovoorts.
 
 # Week 4
 ## Wat heb ik gedaan deze week?
-
+delete gebruikt om reservering te verwijderen uit de database. Was aardig gekloot omdat ik het in eerste instantie met deleteOne() probeerde en er niet uitkwam maar uiteindelijk is het gefixeerd met .remove()
 ### Proces:
 
 ### Iteraties:
