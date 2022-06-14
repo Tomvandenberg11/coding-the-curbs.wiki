@@ -29,7 +29,8 @@ Ik heb de debriefing geschreven, een vragenlijst opgesteld, ontwerpen en wireflo
 ## Wat heb ik gedaan deze week?
 Minimale hoeveelheid checkboxes checked fixed. Responsiveness fixed. melding wanneer er meer dan 2 checkboxes checked zijn gemaakt.
 ### Proces:
-
+Week 3 stond in het teken van het verder bouwen van het prototype. Allereerst hadden we wat gedoe met of we de user case nog wel correct aan het maken waren. We hebben toen een beetje gebrainstormd over hoe we de user case wat beter konden maken. Daarna hebben we het gesprek met de opdrachtgever gehad. Hier hebben we samen met de opdrachtgever kunnen praten over de use case en hebben we wat extra features en verbeteringen voorgesteld. Na het gesprek zijn we druk bezig geweest met werken aan het prototype. Ik heb gewerkt aan de tijden minimale hoeveelheid checked maken, een extra melding toevoegen als er meer dan 2 checkboxes checked zijn en naar heel wat responsiveness gekeken.
+Ook veel andere kleine bugfixes enzovoorts.
 ### Iteraties:
 
 ### Werkwijze en de planning:
