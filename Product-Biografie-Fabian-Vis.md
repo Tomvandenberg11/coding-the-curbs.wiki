@@ -64,7 +64,7 @@ export const deleteRoute = async (req, res) => {
 ```
 
 ### Proces:
-
+Week 4 stond in het teken van bedenken welke features we wel willen uitwerken en welke niet. We hebben niet zoveel issues en ideeën dat we echt knopen moeten gaan doorhakken. Hierbij helpt het project board van GitHub heel erg. We hebben de issues onderverdeeld in MoSCoW. Dit ook zodat het project beter doorgegeven kan worden.
 ### Iteraties:
 
 ### Werkwijze en de planning:
