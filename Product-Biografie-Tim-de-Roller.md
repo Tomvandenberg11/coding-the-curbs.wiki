@@ -16,13 +16,15 @@ Ik heb mee geholpen met de debriefing schrijven & de vragen op te stellen. Een o
 ## Wat heb ik gedaan deze week?
 
 Proces:
-We zijn echt begonnen met het prototype maken, Tom heeft het project opgezet en ik ben begonnen met de pagina waar je tijd kan selecteren & database connectie. Je kan nu in de app een reservering maken door 2 tijden te selecteren, kenteken & email in te vullen en dan zie je dat dit naar de database geschreven is. 
+
 
 Iteraties:
 
 
 Werkwijze en de planning:
-_In de Product Biografie hou je per week bij wat je allemaal hebt gedaan. Je schrijft over het proces, de iteraties, de werkwijze en de planning. Ook schetsen, testen, voorbeeld code en inspiratie zijn deel van de Product Biografie. De Product Biografie is individueel, ook als je in een team werkt._
+
+
+Schetsen & testen:
 
 
 # Week 3
