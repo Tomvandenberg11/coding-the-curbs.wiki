@@ -36,15 +36,33 @@ Minimale hoeveelheid checkboxes checked fixed. Responsiveness fixed. melding wan
 ### Proces:
 Week 3 stond in het teken van het verder bouwen van het prototype. Allereerst hadden we wat gedoe met of we de user case nog wel correct aan het maken waren. We hebben toen een beetje gebrainstormd over hoe we de user case wat beter konden maken. Daarna hebben we het gesprek met de opdrachtgever gehad. Hier hebben we samen met de opdrachtgever kunnen praten over de use case en hebben we wat extra features en verbeteringen voorgesteld. Na het gesprek zijn we druk bezig geweest met werken aan het prototype. Ik heb gewerkt aan de tijden minimale hoeveelheid checked maken, een extra melding toevoegen als er meer dan 2 checkboxes checked zijn en naar heel wat responsiveness gekeken.
 Ook veel andere kleine bugfixes enzovoorts.
-### Iteraties:
 
 ### Werkwijze en de planning:
 
 ### Schetsen & testen:
+We hebben wederom gepresenteerd bij de opdrachtgever. Ook hebben we met de opdrachtgever gediscussieerd over de use case en hebben wat knopen doorgehakt. Dit was nadat we met Robert (onze coach) gepraat hadden over de use case en de onduidelijkheden waar we tegen aan liepen. We hadden toen een kleine vragenlijst opgesteld en deze bij de opdrachtgever neergelegd.
 
 # Week 4
 ## Wat heb ik gedaan deze week?
 delete gebruikt om reservering te verwijderen uit de database. Was aardig gekloot omdat ik het in eerste instantie met deleteOne() probeerde en er niet uitkwam maar uiteindelijk is het gefixeerd met .remove()
+
+```javascript
+export const deleteRoute = async (req, res) => {
+    const code = req.body.code
+    console.log(code)
+
+    reservationsCollection.remove({
+            'code': code
+        })
+        .then(() => {
+            res.render('manage', {
+                title: 'Manage your reservation',
+                reservation: 'test'
+            })
+        })
+}
+```
+
 ### Proces:
 
 ### Iteraties:
