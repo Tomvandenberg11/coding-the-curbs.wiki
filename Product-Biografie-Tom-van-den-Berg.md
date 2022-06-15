@@ -58,7 +58,7 @@ Deze week hadden we wat onduidelijkheden over wat de opdrachtgever uiteindelijk 
 Deze week heb ik ervoor gezorgd dat een gebruiker alleen zijn/haar reserveringen kan beheren. De gebruiker moet de e-mail en kenteken invoeren, waarna de gebruiker een e-mail krijgt met een bevestigingscode. Als deze code overeen komt met het kenteken en e-mail kan de gebruiker de reservering beheren.  
 
 <img width="750" alt="Screenshot 2022-06-15 at 11 24 17" src="https://user-images.githubusercontent.com/15887761/173793262-d437cc3a-8903-4d83-a110-9f703b186053.png">
-<img width="500" alt="Screenshot 2022-06-15 at 11 25 07" src="https://user-images.githubusercontent.com/15887761/173793418-a7851987-4f93-4241-9980-83e5b2851862.png">
+<img height="500" alt="Screenshot 2022-06-15 at 11 25 07" src="https://user-images.githubusercontent.com/15887761/173793418-a7851987-4f93-4241-9980-83e5b2851862.png">
 
 Hierbij heb ik gebruik gemaakt van de `nodemailer` package, waarbij er via Gmail een mail verstuurd kan worden. 
 
