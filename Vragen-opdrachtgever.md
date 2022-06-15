@@ -52,5 +52,9 @@ Tapje met scannen en dan een userflow met het scannen van de map. Welkoms pagina
 
 Kregen als feedback dat we goede vragen stellen en hij vond het fijn dat we mee denken.
 
-We hebben de opdrachtgever aan het denken gezet hoe de app makkelijker kon en of de app uberhaupt nodig is.
+We hebben de opdrachtgever aan het denken gezet hoe de app makkelijker kon en of de app überhaupt nodig is.
+
+
+# Vragen week 4
+Duidelijk maken aan de opdrachtgever dat het niet realistisch is dat we aan het einde van volgende week een product hebben dat in de praktijk gebruikt kan worden op elke locatie. Wel hebben we een prototype die door gebruikers gebruikt kan worden, waarmee een reservering gemaakt kan worden en beheerd kan worden. 
  
