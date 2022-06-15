@@ -19,15 +19,20 @@ Ik heb de debriefing geschreven, een vragenlijst opgesteld, ontwerpen en wireflo
 
 ### Proces:
 
+In week 2 zijn we begonnen met het maken van het prototype. Maandag hebben we de stylegids gekregen van de opdrachtgever. We hebben de kleuren, het font en het logo meegenomen in het ontwerp en in het prototype verwerkt. Ook hebben we de opdrachtgever gepushed om ons duidelijkheid te geven over de API van Coding the Curbs. Uiteindelijk was het niet mogelijk om gebruik te maken van de API dus hebben we zelf een eigen database in MongoDB opgezet. Tijdens de code review met Joost werd er nog extra aandacht besteed aan het samen werken binnen een team. Toen hebben we besloten dat we gebruik gaan maken van issues en het project board in Github. Bij de design review van Vasilis werd nog aandacht besteed aan de use case en dat we die echt heel duidelijk uitgestippeld moesten hebben.
+
 ### Iteraties:
+<img height="500" alt="Screenshot 2022-06-15 at 11 03 57" src="https://user-images.githubusercontent.com/15887761/173788540-efffc6f9-d2e0-44fd-a572-0ca1221c16f4.png">
 
 ### Werkwijze en de planning:
-
+Goede taakverdeling was erg belangrijk merkte wij dus vandaar dat we met GitHub projects aan het werk zijn gegaan.
 ### Schetsen & testen:
+Breakdown schets gemaakt en vrijdag gepresenteerd voor de opdrachtgever. Hij was erg positief en gaf goede feedback.
 
 # Week 3
 ## Wat heb ik gedaan deze week?
 Minimale hoeveelheid checkboxes checked fixed. Responsiveness fixed. melding wanneer er meer dan 2 checkboxes checked zijn gemaakt.
+
 ### Proces:
 Week 3 stond in het teken van het verder bouwen van het prototype. Allereerst hadden we wat gedoe met of we de user case nog wel correct aan het maken waren. We hebben toen een beetje gebrainstormd over hoe we de user case wat beter konden maken. Daarna hebben we het gesprek met de opdrachtgever gehad. Hier hebben we samen met de opdrachtgever kunnen praten over de use case en hebben we wat extra features en verbeteringen voorgesteld. Na het gesprek zijn we druk bezig geweest met werken aan het prototype. Ik heb gewerkt aan de tijden minimale hoeveelheid checked maken, een extra melding toevoegen als er meer dan 2 checkboxes checked zijn en naar heel wat responsiveness gekeken.
 Ook veel andere kleine bugfixes enzovoorts.
