@@ -57,4 +57,16 @@ We hebben de opdrachtgever aan het denken gezet hoe de app makkelijker kon en of
 
 # Vragen week 4
 Duidelijk maken aan de opdrachtgever dat het niet realistisch is dat we aan het einde van volgende week een product hebben dat in de praktijk gebruikt kan worden op elke locatie. Wel hebben we een prototype die door gebruikers gebruikt kan worden, waarmee een reservering gemaakt kan worden en beheerd kan worden. 
+
+Tijdens de laatste check-in hadden we een check-in met Marinus. Hij helpt Iskandar met het ontwikkelen van de software voor Coding the Curbs. Hij vind het idee van de kaart er goed uitzien, maar het werkt nog niet helemaal compleet. Hij vind het ook een goede flow dat de gebruiker pas zijn gegevens moet geven als de gebruiker de reservering wilt beheren. Complimenten dat we het werkend hebben gekregen in deze korte tijd.
+
+Voor volgende week:
+- Zoek smartzone ipv kaart, daarin alle punten zonder beschikbaarheid. Als erop geklikt wordt kan er gewoon een reservering gemaakt waarna er kan gezien kan worden of de plek vrij 
+- Tijden goed als number wegschrijven zodat er op beschikbaarheid gecheckt kan worden.
+- Zoekfunctie bij de map?
+- Userstory herschrijven
+
+Nice to have:
+- Pinnen in de kaart op beschikbaarheid
+- Cookies voor de verificatie
  
