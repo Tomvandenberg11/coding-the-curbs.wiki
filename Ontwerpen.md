@@ -17,7 +17,9 @@
 
 ## Breakdown schetsen
 
-![meesterproef wireflow](https://user-images.githubusercontent.com/43068118/174025544-3faa10b6-5eec-4798-92d5-608d2bc01b0e.png)
+![meesterproef wireflow](https://user-images.githubusercontent.com/43068118/174025992-e8b060f8-5d00-4aba-bfe6-bc127a121a10.jpg)
+
+
 
 
 ## Ideeën: 
