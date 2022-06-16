@@ -10,7 +10,7 @@
 - [[Coding standards]]
 - [[Database]]
 - [[Ontwerpen]]
-- [[Vragen opdrachtgever]]
+- [[Gesprekken opdrachtgever]]
 - [[Feedback]]
 
 [[Product Biografie]]
