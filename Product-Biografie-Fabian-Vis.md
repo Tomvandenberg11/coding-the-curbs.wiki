@@ -63,6 +63,29 @@ export const deleteRoute = async (req, res) => {
 }
 ```
 
+Vervolgens heb ik de styling aangepast van de manage pagina. Daarna heb ik de active footer indicator aangepast want die werkte niet meer met doordat het server-side is. 
+
+```javascript
+var sPath = window.location.pathname;
+var sPage = sPath.substring(sPath.lastIndexOf('/') + 1);
+console.log(sPage);
+if (sPage == "") {
+    footerButton1.classList.add('active')
+} else if (sPage == "addtime" || sPage == "timelist" || sPage == "addtime" || sPage == "succesful") {
+    footerButton1.classList.add('active')
+    footerButton2.classList.remove('active')
+    footerButton3.classList.remove('active')
+} else if (sPage == "checkVerify" || sPage == "verifyCode" || sPage == "delete" || sPage == "verify") {
+    footerButton1.classList.remove('active')
+    footerButton2.classList.remove('active')
+    footerButton3.classList.add('active')
+} else if (sPage == "map") {
+    footerButton1.classList.remove('active')
+    footerButton2.classList.add('active')
+    footerButton3.classList.remove('active')
+}
+```
+
 ### Proces:
 Week 4 stond in het teken van bedenken welke features we wel willen uitwerken en welke niet. We hebben niet zoveel issues en ideeën dat we echt knopen moeten gaan doorhakken. Hierbij helpt het project board van GitHub heel erg. We hebben de issues onderverdeeld in MoSCoW. Dit ook zodat het project beter doorgegeven kan worden.
 ### Iteraties:
