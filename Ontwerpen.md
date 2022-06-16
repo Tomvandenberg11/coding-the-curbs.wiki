@@ -15,6 +15,11 @@
 ![image](https://user-images.githubusercontent.com/30145681/172862199-78c0109f-2ca3-4e79-9493-d47d1e49497f.png)
 ![image](https://user-images.githubusercontent.com/30145681/172862254-e68bda4e-e9bd-4cef-ab27-1e7ec3c919fd.png)
 
+## Breakdown schetsen
+
+![meesterproef wireflow](https://user-images.githubusercontent.com/43068118/174025544-3faa10b6-5eec-4798-92d5-608d2bc01b0e.png)
+
+
 ## Ideeën: 
 
 Een kaart waar de gebruiker interactief kan zien of een smartzone vol is of niet. Als de smartzone beschikbaar is kan je direct reserveren. Een gebruiker moeten in de buurt van de zone zijn om een reservering te maken.
