@@ -9,7 +9,7 @@
 - [[Requirements list]]
 - [[Coding standards]]
 - [[Ontwerpen]]
-- [[Vragen opdrachtgever]]
+- [[Gesprekken opdrachtgever]]
 - [[Feedback]]
 
 [[Product Biografie]]
