@@ -74,6 +74,7 @@ const mailOptions = {
 Verder heb ik samen met Fabian ervoor gezorgd dat de gemaakte reserveringen verwijderd kunnen worden. We waren hier vrij lang mee bezig, omdat er in de MongoDB documentatie stond dat `deleteOne()` gebruikt moest worden. Na verder onderzoek te hebben gedaan, kwamen we erachter dat het met `.remove()` verwijderd wordt uit de database.
 
 ### Iteraties
+We 
 
 ### Werkwijze en de planning
 
