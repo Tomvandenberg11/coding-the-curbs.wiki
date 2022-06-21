@@ -16,7 +16,7 @@ Ik heb meegeholpen aan de debriefing en vragen bedacht om aan Iskandar te stelle
 # Week 2
 
 ## Proces:
-In week 2 zijn we verder gegaan met ons prototype. Maandag hadden we een stylegids van Iskandar gekregen dus konden we direct aan de styling beginnen. Ook hebben we gevraagd aan Iskandar hoe en wat met de API. Daaruit bleek wel dat we niet bijtijds een API gaan krijgen om mee te werken. Dus hebben we besloten een database op te zetten in Mongodb en daar dummy data in te doen. We hebben ook nog een project board gemaakt op Github zodat al onze taken duidelijk staan. Ook hadden we wat goede informatie gekregen tijdens de design reviews. Bij Koop werd het duidelijk dat onze opdrachtgever zelf ook nog in een experiment fase zit want veel onderdelen in zijn idee kloppen niet helemaal. 
+In week 2 zijn we verder gegaan met ons prototype. Maandag hadden we een stylegids van Iskandar gekregen dus konden we direct aan de styling beginnen. Ook hebben we gevraagd aan Iskandar hoe en wat met de API. Daaruit bleek wel dat we niet bijtijds een API gaan krijgen om mee te werken. Dus hebben we besloten een database op te zetten in Mongodb en daar dummy data in te doen. We hebben ook nog een project board gemaakt op Github zodat al onze taken duidelijk staan. Ook hadden we wat goede informatie gekregen tijdens de design reviews. Bij Koop werd het duidelijk dat onze opdrachtgever zelf ook nog in een experiment fase zit want veel onderdelen in zijn idee kloppen niet helemaal. Als laatste heb ik ook nog code conventions gemaakt voor ons project.
 
 ## Iteraties
 ![sssss](https://user-images.githubusercontent.com/43068118/174791329-520b2ced-b96e-48eb-9f6b-8610625d44f9.png)
@@ -28,16 +28,23 @@ De vrijdag hadden we een gesprek met Iskandar om ons werk te laten zien. Hij was
 # Week 3
 
 ## Proces:
-Er is wat verwarring over welke directie we met ons project heen moeten gaan. Dus allereerst hebben we gebrainstormd voor een duidelijke vragenlijst om aan Iskandar te vragen. Iskandar wilt oorspronkelijk alleen maar de dat de gebruiker on the spot een reservatie kan maken maar langzaam leunt hij ook naar de reservaties van afstand maken. Daarom moeten wij nu een duidelijk beeld krijgen over hoe en wat. Na het gesprek met Iskandar hebben we wel wat verduidelijking gekregen en hebben we ook wat van onze eigen ideeën voorgesteld zoals een code via de mail zodat niet iedereen zomaar jouw reservaties kan aanpassen. Over dat soort veiligheids dingen hadden ze nog helemaal niet gedacht.  Daarna zijn we verder gegaan aan ons prototype. Ik heb gewerkt aan de styling van de content. en verdere bugfixes. Ook heb ik de pagina online gezet met Heroku. 
+Er is wat verwarring over welke directie we met ons project heen moeten gaan. Dus allereerst hebben we gebrainstormd voor een duidelijke vragenlijst om aan Iskandar te vragen. Iskandar wilt oorspronkelijk alleen maar de dat de gebruiker on the spot een reservatie kan maken maar langzaam leunt hij ook naar de reservaties van afstand maken. Daarom moeten wij nu een duidelijk beeld krijgen over hoe en wat. Na het gesprek met Iskandar hebben we wel wat verduidelijking gekregen en hebben we ook wat van onze eigen ideeën voorgesteld zoals een code via de mail zodat niet iedereen zomaar jouw reservaties kan aanpassen. Over dat soort veiligheids dingen hadden ze nog helemaal niet gedacht.  Daarna zijn we verder gegaan aan ons prototype. Ik heb gewerkt aan de styling van de content. en verdere bugfixes. Ook heb ik de pagina online gezet met Heroku en een breakdown schets gemaakt van alle componenten en states of responsiveness.
 
 ## Schetsen & testen:
 Er was wel wat onduidelijkheid deze week. Robert vertelde ons dat we nu een keuze moesten maken. Of we gaan het op onze manier maken of we maken het op Iskandars manier en geven hun informatie over waarom het misschien niet zou kunnen werken. Wij hebben de 2e gekozen en zijn doorgegaan met ons prototype. Na nog een gesprek met Iskandar was het wel duidelijk wat we moeten maken.
 
 
 # Week 4
-## Wat heb ik gedaan deze week?
-
 Proces:
+Deze week heb ik gewerkt aan de error page. Wanneer de gebruiker naar een pagina probeert te komen die niet bestaat zullen ze dit te zien krijgen:
+![errr](https://user-images.githubusercontent.com/43068118/174798633-1c891619-9192-490d-b3cf-7c82caa4db3b.png)
+Dit heb ik zo gedaan in de app.js
+![err2](https://user-images.githubusercontent.com/43068118/174798690-b8a45662-c269-4254-8fdd-e0d1e7bc63a6.png)
+
+Verder heb ik veel fixes gedaan aan de styling zoals de buttons die niet responsive waren, een paar active kleuren die veelte fel waren en verschillende states op links en buttons zetten.
+
+
+
 
 Iteraties:
 
