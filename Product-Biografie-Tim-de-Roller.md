@@ -19,6 +19,7 @@ Proces:
 We zijn deze week begonnen met het eerste prototype. We hebben alle ontwerpen bij elkaar gegooid en daar de beste features uit gehaald. Ik heb een database opgezet omdat we hebben gehoord van de opdrachtgever dat we geen toegang kunnen krijgen tot de API. Prototype 1 kan een reservatie maken en bekijken. Je kiest tijdens, voert een kenteken + email in en zo staat die naar de database geschreven. Tijdens de code & design reviews waren er vragen over de bedoeling van de app en kwamen er ook wat vragen bij me op. Deze vragen gaan we samen bundelen en stellen aan de opdrachtgever. Ik heb verder gewerkt aan de tijd lijst & versturen naar de database van de data.
 
 Iteraties:
+
 ![image](https://user-images.githubusercontent.com/30145681/174793980-6bb545dc-dd25-4f34-b1a7-cb4b611581b8.png)
 ![image](https://user-images.githubusercontent.com/30145681/174794144-82a6e02c-7506-4363-9da7-3fb3176a7adf.png)
 
