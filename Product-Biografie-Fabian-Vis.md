@@ -91,13 +91,5 @@ Week 4 stond in het teken van bedenken welke features we wel willen uitwerken en
 
 # Week 5
 ## Wat heb ik gedaan deze week?
-Week 5 stond in het teken van de laatste loodjes leggen. We zijn gaan kijken naar wat er echt in het project moest
-### Proces:
-
-### Iteraties:
-
-### Werkwijze en de planning:
-
-### Schetsen & testen:
-
+Week 5 stond in het teken van de laatste loodjes leggen. We zijn gaan kijken naar wat er echt in het project moest en zo de planning daarop aangepast. Ik kreeg maandag plotseling een bug met de styling op de manage pagina die ik moest oplossen. Verder hebben we gekeken naar de map en hoe we die interactiever konden maken. Als laatste was er natuurlijk nog veel documentatie die ik af moest maken en daar heeft het meeste werk ingezeten.
 
