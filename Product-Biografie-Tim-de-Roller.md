@@ -15,41 +15,41 @@ Ik heb mee geholpen met de debriefing schrijven & de vragen op te stellen. Een o
 # Week 2
 ## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 We zijn deze week begonnen met het eerste prototype. We hebben alle ontwerpen bij elkaar gegooid en daar de beste features uit gehaald. Ik heb een database opgezet omdat we hebben gehoord van de opdrachtgever dat we geen toegang kunnen krijgen tot de API. Prototype 1 kan een reservatie maken en bekijken. Je kiest tijdens, voert een kenteken + email in en zo staat die naar de database geschreven. Tijdens de code & design reviews waren er vragen over de bedoeling van de app en kwamen er ook wat vragen bij me op. Deze vragen gaan we samen bundelen en stellen aan de opdrachtgever. Ik heb verder gewerkt aan de tijd lijst & versturen naar de database van de data.
 
-Iteraties:
+### Iteraties:
 
 ![image](https://user-images.githubusercontent.com/30145681/174793980-6bb545dc-dd25-4f34-b1a7-cb4b611581b8.png)
 ![image](https://user-images.githubusercontent.com/30145681/174794144-82a6e02c-7506-4363-9da7-3fb3176a7adf.png)
 
 
-Werkwijze en de planning:
+### Werkwijze en de planning:
 We hebben het projecten bord opgezet voor github & zijn wat meer met issues gaan werken, dit heeft veel geholpen voor overzicht. Ook zijn we begonnen met het opzetten van de wiki
 
-Schetsen & testen:
+### Schetsen & testen:
 We hebben een breakdown schets gemaakt en vrijdag het prototype laten zien aan de opdrachtgever. Hij was erg positief en gaf goede feedback & ideeën.
 
 # Week 3
 ## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 We gingen verder met de feedback van de opdrachtgever & items die we nog verder wilde bouwen. Ik heb gewerkt aan de "nu reserveren of later" pagina, dit was voor de mensen die op dat moment voor 15 min willen reserveren of later op de dag, dit was een van de feedbackpunten van vrijdag. We zijn deze week ook gaan brainstormen over het idee van de app, hier staat nog wat meer over bij schetsen & testen. Ik heb ook het minimale checken van checkboxes geïmplementeerd alleen was dit beetje quick & dirty code dus Fabian heeft hier verder aan gewerkt.
 
-Iteraties:
+### Iteraties:
 ![image](https://user-images.githubusercontent.com/30145681/174795828-108c4802-ea38-4aaa-b826-14dd08483ffd.png)
 
 
-Werkwijze en de planning:
+### Werkwijze en de planning:
 We hebben MOSCOW opgezet voor github
 
-Schetsen & testen:
+### Schetsen & testen:
 Tijdens de code & design reviews kregen we steeds vragen over het gebruik van de app & waarom gebruikers het zouden gebruiken. Hierdoor kregen we zelf ook vragen en moeite met het idee uitleggen. We hebben vragen opgesteld & zijn met Robert gaan zitten over hoe we het beste konden handelen. De vragen hebben we naar de opdrachtgever gestuurd en overleg met hem gehad. Tijdens dat overleg zijn we op het idee gekomen van een kaart waar je de Smart Zones kan bekijken. Zo kan je zien waar zones zitten.
 
 # Week 4
 ## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 Ik ben aan het werk gegaan met de kaart. Ik moest zoeken naar een goede kaart die we konden gebruiken en ik heb Mapbox gevonden. Met deze API kunnen we een kaart laten zien, hier punten op zetten & functies toevoegen op de markers op de kaart zodat als je op deze drukt kan lezen welke smart zone het is. Zo zou je van tevoren kunnen zien of de Smartzone gebruik wordt of niet. Ook ben in begonnen met de tijden anders in de database verwerken zodat je hier makkelijker de begin en eind tijd uit kan lezen. We willen een begin en eind tijd hebben + datum zodat je hier mee kan kijken of iets bezet is. Ook was ik er achter gekomen dat de timer geen 0 bij enkele cijfers gaf, dus tijdens zagen er zo uit: 13:1. Hier heb ik een fix voor gemaakt, die was alleen niet zo mooi:
 ``` js
   if (
@@ -68,17 +68,17 @@ Ik ben aan het werk gegaan met de kaart. Ik moest zoeken naar een goede kaart di
   }
 ```
 
-Iteraties:
+### Iteraties:
 ![image](https://user-images.githubusercontent.com/30145681/174797354-f403fe6f-e26a-4b52-a14c-8d3531bb51d2.png)
 ![image](https://user-images.githubusercontent.com/30145681/174797199-28cb47b5-4048-4b6b-b8a8-98e870807628.png)
 
 # Week 5
 ## Wat heb ik gedaan deze week?
 
-Proces:
+### Proces:
 
-Iteraties:
+### Iteraties:
 
-Werkwijze en de planning:
+### Werkwijze en de planning:
 
-Schetsen & testen:
+### Schetsen & testen:
