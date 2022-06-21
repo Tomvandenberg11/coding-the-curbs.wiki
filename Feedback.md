@@ -3,13 +3,3 @@ Niet de rol van alleen front-ender opnemen, maar ook van onderzoeker en designer
 
 Meer (praktijk)onderzoek doen naar de oplossing
 
-# Feedback opdrachtgever
-
-## Week 1
-
-## Week 2
-
-## Week 3
-
-## Week 4
-
