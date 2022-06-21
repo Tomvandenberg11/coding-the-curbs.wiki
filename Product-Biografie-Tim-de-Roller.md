@@ -76,9 +76,20 @@ Ik ben aan het werk gegaan met de kaart. Ik moest zoeken naar een goede kaart di
 ## Wat heb ik gedaan deze week?
 
 ### Proces:
+Ik heb markers toegevoegd aan de kaart met een pop-up waar je kan lezen welke smartzone het is. Ook heb ik voor de "nu reserveren tijd"" gefixt zodat dit ook goed in de database komt. Hier was ook weer een berekening nodig om een begin + eind tijd te maken, best simpele code: 
+``` js
+  if (endTimeMinutes > 59) {
+    endTimeMinutes = endTimeMinutes - 60;
+    endTimeHours = endTimeHours + 1;
+  }
+
+  if (endTimeHours > 23) {
+    endTimeHours = 0;
+  }
+```
+Ook heb ik de service worker erin gezet en samen met het manifest os het nu ook een PWA! Ben ook bezig geweest met wat meer documentatie in de code & over mapbox. Zo kunnen de mensen die verder met de code gaan er wat makkelijker mee beginnen.
 
 ### Iteraties:
+![image](https://user-images.githubusercontent.com/30145681/174798957-5fec5d34-c21b-4c82-8768-bf375d9dd7e8.png)
+![image](https://user-images.githubusercontent.com/30145681/174799013-41c4a6a4-e777-4191-bc50-f7975b416bd9.png)
 
-### Werkwijze en de planning:
-
-### Schetsen & testen:
