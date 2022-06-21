@@ -16,7 +16,9 @@ Ik heb meegeholpen aan de debriefing en vragen bedacht om aan Iskandar te stelle
 # Week 2
 
 ## Proces:
+In week 2 zijn we begonnen met het maken van het prototype. Maandag hebben we de stylegids gekregen van de opdrachtgever. We hebben de kleuren, het font en het logo meegenomen in het ontwerp en in het prototype verwerkt. Ook hebben we de opdrachtgever gepushed om ons duidelijkheid te geven over de API van Coding the Curbs. Uiteindelijk was het niet mogelijk om gebruik te maken van de API dus hebben we zelf een eigen database in MongoDB opgezet. Tijdens de code review met Joost werd er nog extra aandacht besteed aan het samen werken binnen een team. Toen hebben we besloten dat we gebruik gaan maken van issues en het project board in Github. Bij de design review van Vasilis werd nog aandacht besteed aan de use case en dat we die echt heel duidelijk uitgestippeld moesten hebben.
 
+In week 2 zijn we verder gegaan met ons prototype. Maandag hadden we een stylegids van Iskandar gekregen dus konden we direct aan de styling beginnen. Ook hebben we gevraagd aan Iskandar hoe en wat met de API. Daaruit bleek wel dat we niet bijtijds een API gaan krijgen om mee te werken. Dus hebben we besloten een database op te zetten en daar dummy data in te doen.  
 
 ## Werkwijze en de planning:
 
