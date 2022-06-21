@@ -16,14 +16,14 @@ Ik heb meegeholpen aan de debriefing en vragen bedacht om aan Iskandar te stelle
 # Week 2
 
 ## Proces:
-In week 2 zijn we begonnen met het maken van het prototype. Maandag hebben we de stylegids gekregen van de opdrachtgever. We hebben de kleuren, het font en het logo meegenomen in het ontwerp en in het prototype verwerkt. Ook hebben we de opdrachtgever gepushed om ons duidelijkheid te geven over de API van Coding the Curbs. Uiteindelijk was het niet mogelijk om gebruik te maken van de API dus hebben we zelf een eigen database in MongoDB opgezet. Tijdens de code review met Joost werd er nog extra aandacht besteed aan het samen werken binnen een team. Toen hebben we besloten dat we gebruik gaan maken van issues en het project board in Github. Bij de design review van Vasilis werd nog aandacht besteed aan de use case en dat we die echt heel duidelijk uitgestippeld moesten hebben.
+In week 2 zijn we verder gegaan met ons prototype. Maandag hadden we een stylegids van Iskandar gekregen dus konden we direct aan de styling beginnen. Ook hebben we gevraagd aan Iskandar hoe en wat met de API. Daaruit bleek wel dat we niet bijtijds een API gaan krijgen om mee te werken. Dus hebben we besloten een database op te zetten in Mongodb en daar dummy data in te doen. We hebben ook nog een project board gemaakt op Github zodat al onze taken duidelijk staan. Ook hadden we wat goede informatie gekregen tijdens de design reviews. Bij Koop werd het duidelijk dat onze opdrachtgever zelf ook nog in een experiment fase zit want veel onderdelen in zijn idee kloppen niet helemaal. 
 
-In week 2 zijn we verder gegaan met ons prototype. Maandag hadden we een stylegids van Iskandar gekregen dus konden we direct aan de styling beginnen. Ook hebben we gevraagd aan Iskandar hoe en wat met de API. Daaruit bleek wel dat we niet bijtijds een API gaan krijgen om mee te werken. Dus hebben we besloten een database op te zetten en daar dummy data in te doen.  
-
-## Werkwijze en de planning:
-
+## Iteraties
+![sssss](https://user-images.githubusercontent.com/43068118/174791329-520b2ced-b96e-48eb-9f6b-8610625d44f9.png)
 
 ## Schetsen & testen:
+De vrijdag hadden we een gesprek met Iskandar om ons werk te laten zien. Hij was tevreden over onze progressie.
+
 
 # Week 3
 
