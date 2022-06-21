@@ -33,31 +33,43 @@ We hebben een breakdown schets gemaakt en vrijdag het prototype laten zien aan d
 ## Wat heb ik gedaan deze week?
 
 Proces:
-We gingen verder met de feedback van de opdrachtgever & items die we nog verder wilde bouwen. Ik heb gewerkt aan de "nu reserveren of later" pagina, dit was voor de mensen die op dat moment voor 15 min willen reserveren of later op de dag, dit was een van de feedbackpunten van vrijdag. 
+We gingen verder met de feedback van de opdrachtgever & items die we nog verder wilde bouwen. Ik heb gewerkt aan de "nu reserveren of later" pagina, dit was voor de mensen die op dat moment voor 15 min willen reserveren of later op de dag, dit was een van de feedbackpunten van vrijdag. We zijn deze week ook gaan brainstormen over het idee van de app, hier staat nog wat meer over bij schetsen & testen. Ik heb ook het minimale checken van checkboxes geïmplementeerd alleen was dit beetje quick & dirty code dus Fabian heeft hier verder aan gewerkt.
 
 Iteraties:
+![image](https://user-images.githubusercontent.com/30145681/174795828-108c4802-ea38-4aaa-b826-14dd08483ffd.png)
 
 
 Werkwijze en de planning:
-
+We hebben MOSCOW opgezet voor github
 
 Schetsen & testen:
-
+Tijdens de code & design reviews kregen we steeds vragen over het gebruik van de app & waarom gebruikers het zouden gebruiken. Hierdoor kregen we zelf ook vragen en moeite met het idee uitleggen. We hebben vragen opgesteld & zijn met Robert gaan zitten over hoe we het beste konden handelen. De vragen hebben we naar de opdrachtgever gestuurd en overleg met hem gehad. Tijdens dat overleg zijn we op het idee gekomen van een kaart waar je de Smart Zones kan bekijken. Zo kan je zien waar zones zitten.
 
 # Week 4
 ## Wat heb ik gedaan deze week?
 
 Proces:
-
+Ik ben aan het werk gegaan met de kaart. Ik moest zoeken naar een goede kaart die we konden gebruiken en ik heb Mapbox gevonden. Met deze API kunnen we een kaart laten zien, hier punten op zetten & functies toevoegen op de markers op de kaart zodat als je op deze drukt kan lezen welke smart zone het is. Zo zou je van tevoren kunnen zien of de Smartzone gebruik wordt of niet. Ook ben in begonnen met de tijden anders in de database verwerken zodat je hier makkelijker de begin en eind tijd uit kan lezen. We willen een begin en eind tijd hebben + datum zodat je hier mee kan kijken of iets bezet is. Ook was ik er achter gekomen dat de timer geen 0 bij enkele cijfers gaf, dus tijdens zagen er zo uit: 13:1. Hier heb ik een fix voor gemaakt, die was alleen niet zo mooi:
+``` js
+  if (
+    minutes === 0 ||
+    minutes === 1 ||
+    minutes === 2 ||
+    minutes === 3 ||
+    minutes === 4 ||
+    minutes === 5 ||
+    minutes === 6 ||
+    minutes === 7 ||
+    minutes === 8 ||
+    minutes === 9
+  ) {
+    minutes = "0" + minutes;
+  }
+```
 
 Iteraties:
-
-
-Werkwijze en de planning:
-
-
-Schetsen & testen:
-
+![image](https://user-images.githubusercontent.com/30145681/174797354-f403fe6f-e26a-4b52-a14c-8d3531bb51d2.png)
+![image](https://user-images.githubusercontent.com/30145681/174797199-28cb47b5-4048-4b6b-b8a8-98e870807628.png)
 
 # Week 5
 ## Wat heb ik gedaan deze week?
