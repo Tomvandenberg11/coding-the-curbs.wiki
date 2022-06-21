@@ -14,26 +14,26 @@ Ik heb meegeholpen aan de debriefing en vragen bedacht om aan Iskandar te stelle
 ![gangaaaa](https://user-images.githubusercontent.com/43068118/174783547-7996e679-634b-482b-85d4-226ccf383647.png)
 
 # Week 2
-## Wat heb ik gedaan deze week?
 
-Proces:
+## Proces:
 
-Iteraties:
 
-Werkwijze en de planning:
+## Werkwijze en de planning:
 
-Schetsen & testen:
+
+## Schetsen & testen:
 
 # Week 3
-## Wat heb ik gedaan deze week?
 
-Proces:
+## Proces:
 
-Iteraties:
 
-Werkwijze en de planning:
+## Werkwijze en de planning:
 
-Schetsen & testen:
+
+## Schetsen & testen:
+
+
 
 # Week 4
 ## Wat heb ik gedaan deze week?
@@ -47,12 +47,11 @@ Werkwijze en de planning:
 Schetsen & testen:
 
 # Week 5
-## Wat heb ik gedaan deze week?
 
-Proces:
+## Proces:
 
-Iteraties:
 
-Werkwijze en de planning:
+## Werkwijze en de planning:
 
-Schetsen & testen:
+
+## Schetsen & testen:
