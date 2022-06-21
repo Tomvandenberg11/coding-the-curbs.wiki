@@ -5,3 +5,11 @@ Meer (praktijk)onderzoek doen naar de oplossing
 
 # Feedback opdrachtgever
 
+## Week 1
+
+## Week 2
+
+## Week 3
+
+## Week 4
+
