@@ -41,7 +41,7 @@ Deze week heb ik gewerkt aan de error page. Wanneer de gebruiker naar een pagina
 Dit heb ik zo gedaan in de app.js
 ![err2](https://user-images.githubusercontent.com/43068118/174798690-b8a45662-c269-4254-8fdd-e0d1e7bc63a6.png)
 
-Verder heb ik veel fixes gedaan aan de styling zoals de buttons die niet responsive waren, een paar active kleuren die veelte fel waren en verschillende states op links en buttons zetten.
+Verder heb ik veel fixes gedaan aan de styling zoals de buttons die niet responsive waren, een paar active kleuren die veelte fel waren en verschillende states op links en buttons zetten. Ook hebben we wat tijd uitbesteden aan onze MoSCoW aangezien Iskandar steeds meer en meer wou hebben. 
 
 
 
