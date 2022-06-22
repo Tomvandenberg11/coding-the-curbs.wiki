@@ -15,6 +15,6 @@ Ik heb veel tijd besteed aan het denken hoe de database zou moeten werken & hoe 
 
 # Reflectie Sietse Roos
 
-Hoe het project verlopen was had ik niet helemaal verwacht maar wel op een goede manier. Wij kwamen er namelijk snel al achter dat onze opdrachtgever zelf zijn zaakjes ook niet helemaal op orde had. Dit bekend dat wij best veel input hadden qua design keuzes wat ik heel leuk vond. Er waren punten dat wij echt samen met de opdrachtgever aan het brainstormen waren over bepaalde problemen en hij naam onze feedback heel serieus. Hierdoor heb ik ook geleerd om goed voor jezelf te bepalen wat af en wat niet af gaat komen in een bepaalde tijd en dit goed te communiceren met de opdrachtgever. We waren ook netjes bezig met de documentatie en hebben dit een keer niet achterwegen gelaten.
+Hoe het project verlopen was had ik niet helemaal verwacht maar wel op een goede manier. Wij kwamen er namelijk snel al achter dat de opdrachtgever wat minder ver in het proces was dan wij dagen. Dit bekend dat wij best veel input hadden qua design keuzes wat ik heel leuk vond. Er waren punten dat wij echt samen met de opdrachtgever aan het brainstormen waren over bepaalde problemen en hij naam onze feedback heel serieus. Hierdoor heb ik ook geleerd om goed voor jezelf te bepalen wat af en wat niet af gaat komen in een bepaalde tijd en dit goed te communiceren met de opdrachtgever. We waren ook netjes bezig met de documentatie en hebben dit een keer niet achterwegen gelaten. 
 
 
