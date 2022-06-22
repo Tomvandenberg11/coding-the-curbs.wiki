@@ -11,7 +11,7 @@
 - [[Coding standards]]
 - [[Style guide]]
 - [[Mapbox]]
-- [[Node Mailer]]
+- [[NodeMailer]]
 - [[Database]]
 - [[Ontwerpen]]
 - [[Future features]]
