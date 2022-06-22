@@ -53,3 +53,6 @@ Verder heb ik veel fixes gedaan aan de styling zoals de buttons die niet respons
 ## Proces:
 Dit is de laatste week dus het is tijd voor de laatste loodjes. We hebben vorige week al heel goed een MoSCoW opgezet dus we moeten gewoon het lijstje afwerken. De main content op de pagina werkte rond dit punt wel maar er waren nog wat bugs met de styling en responsiveness. Ook waren er Heroku problemen ontstaan die opgelost moesten worden. Naast bugfixes die ik heb opgelost heb ik ook gewerkt aan de documentatie waaronder de code conventions verbeterd, Reflectie schrijven, Toevoegingen aan readme etc.
 
+![gbb](https://user-images.githubusercontent.com/43068118/175017672-a66751aa-c3ca-414e-83c3-14aa96d7ed89.png)
+
+
