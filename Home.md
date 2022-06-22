@@ -20,7 +20,7 @@
 
 [[Product Biografie]]
 - [[Product Biografie Fabian Vis]]
-- [[Product Biografie Sietste Roos]]
+- [[Product Biografie Sietse Roos]]
 - [[Product Biografie Tim de Roller]]
 - [[Product Biografie Tom van den Berg]]
 
