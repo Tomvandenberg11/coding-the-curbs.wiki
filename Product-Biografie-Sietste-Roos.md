@@ -37,27 +37,19 @@ Er was wel wat onduidelijkheid deze week. Robert vertelde ons dat we nu een keuz
 # Week 4
 Proces:
 Deze week heb ik gewerkt aan de error page. Wanneer de gebruiker naar een pagina probeert te komen die niet bestaat zullen ze dit te zien krijgen:
+
 ![errr](https://user-images.githubusercontent.com/43068118/174798633-1c891619-9192-490d-b3cf-7c82caa4db3b.png)
-Dit heb ik zo gedaan in de app.js
+
+Dit heb ik zo gedaan in de app.js:
+
 ![err2](https://user-images.githubusercontent.com/43068118/174798690-b8a45662-c269-4254-8fdd-e0d1e7bc63a6.png)
 
 Verder heb ik veel fixes gedaan aan de styling zoals de buttons die niet responsive waren, een paar active kleuren die veelte fel waren en verschillende states op links en buttons zetten. Ook hebben we wat tijd uitbesteden aan onze MoSCoW aangezien Iskandar steeds meer en meer wou hebben. 
 
 
 
-
-Iteraties:
-
-Werkwijze en de planning:
-
-Schetsen & testen:
-
 # Week 5
 
 ## Proces:
+Dit is de laatste week dus het is tijd voor de laatste loodjes. We hebben vorige week al heel goed een MoSCoW opgezet dus we moeten gewoon het lijstje afwerken. De main content op de pagina werkte rond dit punt wel maar er waren nog wat bugs met de styling en responsiveness. Ook waren er Heroku problemen ontstaan die opgelost moesten worden. Naast bugfixes die ik heb opgelost heb ik ook gewerkt aan de documentatie waaronder de code conventions verbeterd, Reflectie schrijven, Toevoegingen aan readme etc.
 
-
-## Werkwijze en de planning:
-
-
-## Schetsen & testen:
