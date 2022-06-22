@@ -9,6 +9,7 @@
 - [[Job stories]]
 - [[Requirements list]]
 - [[Coding standards]]
+- [[Style guide]]
 - [[Mapbox]]
 - [[Node Mailer]]
 - [[Database]]
