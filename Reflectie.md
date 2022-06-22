@@ -17,4 +17,11 @@ Ik heb veel tijd besteed aan het denken hoe de database zou moeten werken & hoe 
 
 Hoe het project verlopen was had ik niet helemaal verwacht maar wel op een goede manier. Wij kwamen er namelijk snel al achter dat de opdrachtgever wat minder ver in het proces was dan wij dagen. Dit bekend dat wij best veel input hadden qua design keuzes wat ik heel leuk vond. Er waren punten dat wij echt samen met de opdrachtgever aan het brainstormen waren over bepaalde problemen en hij naam onze feedback heel serieus. Hierdoor heb ik ook geleerd om goed voor jezelf te bepalen wat af en wat niet af gaat komen in een bepaalde tijd en dit goed te communiceren met de opdrachtgever. We waren ook netjes bezig met de documentatie en hebben dit een keer niet achterwegen gelaten. 
 
+# Reflectie Tom van den Berg
+Ik vind dat het project achteraf goed verlopen is. Er zijn een aantal dingen waar we vooraf niet op gerekend hadden, maar uiteindelijk leren we hier weer van. Ik ben blij dat we voor deze opdracht gekozen hebben. Het is een leuke uitdaging geweest, door de problemen waar we tegenaan liepen. Zo werd er aan het begin van het project gezegd dat we een API konden gebruiken, maar hier kregen we uiteindelijk geen toegang toe. Hierdoor moesten we zelf een database opzetten waarbij de gebruikers een reservering kunnen maken. Ik heb veel nieuwe dingen geleerd tijdens het codeer proces. Zo heb ik geleerd om een mail naar de gebruiker te sturen en om in server-side modules te werken.
+
+Ook vind ik veel geleerd door met een opdrachtgever te werken. In het begin ga je er als developer toch meer vanuit dat je een design en een API aangeleverd krijgt, waarna je meteen kan beginnen met coderen. Dit is uiteindelijk niet het geval geweest. We hebben het design voor de applicatie en de database zelf gemaakt en opgezet. We hebben zelfs met de opdrachtgever meegedacht aan het concept, waardoor we tot een aantal extra features, zoals de kaart en de bevestigingsmail zijn gekomen. 
+
+Na deze 5 weken ben ik blij op hoe ver we zijn gekomen, omdat we een goed werkende prototype hebben ontwikkeld die bijna gebruikt kan worden. Ook ben ik blij met wat ik geleerd heb, zowel als developer en conceptueel.
+
 
