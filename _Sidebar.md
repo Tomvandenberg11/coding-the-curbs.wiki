@@ -10,6 +10,7 @@
 - [[Requirements list]]
 - [[Coding standards]]
 - [[Mapbox]]
+- [[Node Mailer]]
 - [[Database]]
 - [[Ontwerpen]]
 - [[Future features]]
