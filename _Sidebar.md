@@ -9,6 +9,7 @@
 - [[Job stories]]
 - [[Requirements list]]
 - [[Coding standards]]
+- [[Mapbox]]
 - [[Database]]
 - [[Ontwerpen]]
 - [[Gesprekken opdrachtgever]]
