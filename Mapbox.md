@@ -1,5 +1,5 @@
 # Mapbox
-https://www.mapbox.com/
+Website: https://www.mapbox.com/
 
 We hebben Mapbox gebruikt voor de interactieve kaart. Hier kan je de documentatie vinden van Mapbox: https://docs.mapbox.com/
 
