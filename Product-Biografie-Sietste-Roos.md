@@ -55,6 +55,7 @@ Dit is de laatste week dus het is tijd voor de laatste loodjes. We hebben vorige
 
 ## Iteraties
 
-![gbb](https://user-images.githubusercontent.com/43068118/175017672-a66751aa-c3ca-414e-83c3-14aa96d7ed89.png)
+![dsasdsadsa](https://user-images.githubusercontent.com/43068118/175017930-8d7efb7a-f2c8-4c38-86bd-e5f15a0fc13b.png)
+
 
 
