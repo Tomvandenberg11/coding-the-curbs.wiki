@@ -12,6 +12,7 @@
 - [[Mapbox]]
 - [[Database]]
 - [[Ontwerpen]]
+- [[Future features]]
 - [[Gesprekken opdrachtgever]]
 - [[Feedback]]
 
