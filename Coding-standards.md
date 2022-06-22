@@ -23,4 +23,5 @@ Wij zijn van mening dat codestandaarden nog belangrijker zijn als je als team we
 * Wij gebruiken geen **var** Alleen **const** en **let**
 * Wij gebruiken **ES6** syntax
 * Wij eindigen een statement niet met een puntkomma
+* Wij maken gebruik van routing en modules
 
