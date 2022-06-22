@@ -4,4 +4,4 @@ Ik heb een hoop geleerd tijdens deze 5 weken met Coding the Curbs. Niet alleen i
 
 ## Reflectie Tim de Roller
 
-Ik heb
+We hebben nu 5 weken gewerkt aan het project voor Coding the Curbs en zijn voor mijn gevoel best ver gekomen.
