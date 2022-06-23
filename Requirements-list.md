@@ -1,6 +1,5 @@
 ## Requirements list:
 * QR-Code
-* Iets om de QR-code mee te scannen
 * Inputveld voor kenteken
 * Tijd kunnen reserveren
 * Confirmatie dat jij jij bent ;)
