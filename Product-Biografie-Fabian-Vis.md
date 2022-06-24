@@ -105,7 +105,7 @@ We hebben gebruik gemaakt van CSS uiteraard. Zo netjes mogelijk en zo weinig mog
 We hebben een service worker geïmplementeerd alleen hadden we niet genoeg tijd om hem goed werkend te laten werken dus hebben we hem voor nu uitgezet. Ook hebben we een manifest zodat de applicatie als PWA gebruikt kan worden. Ook is de applicatie server-side renderd met client side javascript
 
 ## Browser technologies
-Minder tijd besteed aan Browser technologies besteed. De user flow werkt simpel weg niet zonder javascript.
+Minder tijd besteed aan Browser technologies besteed. De user flow werkt simpel weg niet zonder javascript. Simpele accessibility functionaliteiten werken uiteraard wel. 
 
 ## Realtime web
 Het idee was dat we doormiddel van sockets een reservering 2 minuten vast konden houden alleen hebben we dit niet optijd kunnen realiseren.
