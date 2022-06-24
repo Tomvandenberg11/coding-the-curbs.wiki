@@ -175,3 +175,22 @@ Ook heb ik een manifest toegevoegd aan het project, zodat de webpagina toegevoeg
   ]
 }
 ```
+
+## Reflectie op eigen niveau
+### Web App from scratch
+Voor wafs hebben we een client side applicatie gemaakt. Dit hebben we terug laten komen door data uit een database te halen en error states toe te voegen in het project.
+
+### CSS to the rescue
+Bij CSS to the rescue hebben we een animatie met CSS gemaakt. Dit hebben we gebruikt in het project door custom properties te gebruiken in het project. 
+
+### Progressive Web apps
+Bij het vak Progressive Web apps hebben we een client-side applicatie gemaakt. We hebben voor dit project een server-side applicatie gemaakt. Hiervoor hebben we een service-worker toegevoegd, maar deze hebben we uitgezet omdat we niet genoeg tijd hadden om deze te testen. Ook hebben we een manifest gebruikt om van de applicatie een web app te maken.
+
+### Browser technologies
+Voor Browser Technologies hebben we een website gemaakt met We hebben minder tijd besteed aan dit vak, omdat onze applicatie ook veel draait op client-side JavaScript. We zijn hier uiteindelijk niet aan toegekomen. 
+
+### Realtime web
+Bij dit vak hebben we een client-side applicatie gemaakt met sockets. We wilden bij ons project een socket toevoegen waardoor het niet meer mogelijk wordt dat twee mensen op hetzelfde moment dezelfde tijd reserveren, maar hier zijn we niet aan toegekomen.  
+
+### Human centered design
+Voor dit vak hebben we een website gemaakt die precies op maat gemaakt is voor onze gebruiker. Dit hebben we toegepast omdat we de app hebben gemaakt en gedesigned vanuit de gebruiker. Mede hierdoor is ook de user story verandert omdat dit in het voordeel is van de gebruiker. 
