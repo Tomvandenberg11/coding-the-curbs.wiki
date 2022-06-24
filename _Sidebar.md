@@ -26,6 +26,6 @@
 - [[Product Biografie Tim de Roller]]
     - [Reflectie op eigen niveau Tim](https://github.com/Tomvandenberg11/coding-the-curbs/wiki/Product-Biografie-Tim-de-Roller#reflectie-op-eigen-niveau)
 - [[Product Biografie Tom van den Berg]]
-    - [Reflectie op eigen niveau Tom]()
+    - [Reflectie op eigen niveau Tom](https://github.com/Tomvandenberg11/coding-the-curbs/wiki/Product-Biografie-Tom-van-den-Berg#reflectie-op-eigen-niveau)
         
 [[Reflectie]]
