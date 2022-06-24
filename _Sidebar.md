@@ -22,7 +22,7 @@
 - [[Product Biografie Fabian Vis]]
     - [Reflectie op eigen niveau Fabian](https://github.com/Tomvandenberg11/coding-the-curbs/wiki/Product-Biografie-Fabian-Vis#reflectie-op-eigen-niveau)
 - [[Product Biografie Sietse Roos]]
-    - [Reflectie op eigen niveau Sietse](https://github.com/sietse333/coding-the-curbs/wiki/Product-Biografie-Sietse=Roos#reflectie-op-eigen-niveau)
+    - [Reflectie op eigen niveau Sietse]()
 - [[Product Biografie Tim de Roller]]
     - [Reflectie op eigen niveau Tim](https://github.com/Tomvandenberg11/coding-the-curbs/wiki/Product-Biografie-Tim-de-Roller#reflectie-op-eigen-niveau)
 - [[Product Biografie Tom van den Berg]]
