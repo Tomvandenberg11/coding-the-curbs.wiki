@@ -190,7 +190,7 @@ Bij het vak Progressive Web apps hebben we een client-side applicatie gemaakt. W
 Voor Browser Technologies hebben we een website gemaakt met We hebben minder tijd besteed aan dit vak, omdat onze applicatie ook veel draait op client-side JavaScript. We zijn hier uiteindelijk niet aan toegekomen. 
 
 ### Realtime web
-Bij dit vak hebben we een client-side applicatie gemaakt met sockets. We wilden bij ons project een socket toevoegen waardoor het niet meer mogelijk wordt dat twee mensen op hetzelfde moment dezelfde tijd reserveren, maar hier zijn we niet aan toegekomen.  
+Bij dit vak hebben we een server-side applicatie gemaakt met sockets. We wilden bij ons project een socket toevoegen waardoor het niet meer mogelijk wordt dat twee mensen op hetzelfde moment dezelfde tijd reserveren, maar hier zijn we niet aan toegekomen.  
 
 ### Human centered design
 Voor dit vak hebben we een website gemaakt die precies op maat gemaakt is voor onze gebruiker. Dit hebben we toegepast omdat we de app hebben gemaakt en gedesigned vanuit de gebruiker. Mede hierdoor is ook de user story verandert omdat dit in het voordeel is van de gebruiker. 
