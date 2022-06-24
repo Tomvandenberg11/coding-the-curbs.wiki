@@ -94,5 +94,23 @@ Week 5 stond in het teken van de laatste loodjes leggen. We zijn gaan kijken naa
 ### Iteraties
 <img width="341" alt="Schermafbeelding 2022-06-22 om 12 46 30" src="https://user-images.githubusercontent.com/70572501/175011108-7a17c56b-2fb8-457e-9843-ff4629927817.png">
 
+# Reflectie op eigen niveau
+## Web App from scratch
+We hebben de folder structuur van WAFS gebruikt. Ook hebben we gebruik gemaakt van het opzetten van een project op GitHub wat we geleerd hebben bij WAFS. Misschien ook een stukje client-side javascript? Gebruik gemaakt van de UI stacks.
+
+## CSS to the rescue
+We hebben gebruik gemaakt van CSS uiteraard. Zo netjes mogelijk en zo weinig mogelijk div's en classes. Goed gebruik gemaakt van selecteren zoals :nth-of-type(2) enzovoorts.
+
+## Progressive Webapps
+We hebben een service worker geïmplementeerd alleen hadden we niet genoeg tijd om hem goed werkend te laten werken dus hebben we hem voor nu uitgezet. Ook hebben we een manifest zodat de applicatie als PWA gebruikt kan worden. Ook is de applicatie server-side renderd met client side javascript
+
+## Browser technologies
+Minder tijd besteed aan Browser technologies besteed. De user flow werkt simpel weg niet zonder javascript.
+
+## Realtime web
+Het idee was dat we doormiddel van sockets een reservering 2 minuten vast konden houden alleen hebben we dit niet optijd kunnen realiseren.
+
+## Human center design
+We hebben goed nagedacht over de eindgebruiker en de use case omdat we een beetje twijfelde aan de eerste use case. Hierdoor is onze use case aardig veranderd. We hebben samen met de opdrachtgever gebrainstormd over de gebruiker en de use case.
 
 
