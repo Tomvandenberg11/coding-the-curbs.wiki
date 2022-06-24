@@ -97,13 +97,20 @@ Ik heb ook https://github.com/Tomvandenberg11/coding-the-curbs/wiki/Mapbox#mapbo
 
 # Reflectie op eigen niveau
 ## Web App from scratch
+We hebben gebruikt gemaakt van UI stacks. We hebben ook de folder structuur overgenomen & gewerkt met github. We zijn gaan werken met github projects om overzicht te houden.
 
 ## CSS to the rescue
+Ik heb gebruik gemaakt van CSS variabelen & met transities gewerkt. We hebben de huisstijlkleuren in de variabelen gezet om zo de stijlgids goed te kunnen volgen. We hebben ook meer met selectoren gewerkt, ik heb vaak een container een class gegeven & daar dan verdere styling gedaan met selectoren.
 
-## Progressive Webapps
+## Progressive Web Apps
+We hebben onze app server side gerendert. Ook hebben we een service worker gemaakt alleen niet genoeg tijd gehad om die goed te testen, daarom hebben we die uit gezet. We hebben ook een manifest om het een PWA te maken.
 
 ## Browser technologies
+We hebben minder met dit vak gedaan omdat we hier wat minder tijd voor hadden. De app werkt jammer genoeg niet zonder Javascript. We hebben wel rekening gehouden met simpele accessibility dingen.
 
 ## Realtime web
+We willen met sockets een plek real time reserveren voor 2 minuten als iemand bezig is met hun gegevens aan het invullen zijn. Jammer genoeg hebben we hier niet genoeg tijd voor gehad en staat dit nog als issue open.
 
-## Human center design
+## Human centered design
+We hebben ons gezet in de voeten van de gebruiker en nagedacht over waar de app voor gebruikt zal worden. We hebben aanpassingen gedaan aan de use case & met de opdrachtgever gezeten en overlegd.
+
