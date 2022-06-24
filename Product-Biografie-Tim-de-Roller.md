@@ -95,9 +95,15 @@ Ik heb ook https://github.com/Tomvandenberg11/coding-the-curbs/wiki/Mapbox#mapbo
 ![image](https://user-images.githubusercontent.com/30145681/174798957-5fec5d34-c21b-4c82-8768-bf375d9dd7e8.png)
 ![image](https://user-images.githubusercontent.com/30145681/174799013-41c4a6a4-e777-4191-bc50-f7975b416bd9.png)
 
-Web App from scratch
-CSS to the rescue
-Progressive Webapps
-Browser technologies
-Realtime web
-Human center design
+# Reflectie op eigen niveau
+## Web App from scratch
+
+## CSS to the rescue
+
+## Progressive Webapps
+
+## Browser technologies
+
+## Realtime web
+
+## Human center design
