@@ -58,4 +58,23 @@ Dit is de laatste week dus het is tijd voor de laatste loodjes. We hebben vorige
 ![dsasdsadsa](https://user-images.githubusercontent.com/43068118/175017930-8d7efb7a-f2c8-4c38-86bd-e5f15a0fc13b.png)
 
 
+# Reflectie op eigen niveau
+## Web App from scratch
+We hebben data uit een database gehaald en dit getoond op onze pagina. Ook hebben we een error state toegevoegd wat we geleerd hadden in wafs
+
+## CSS to the rescue
+We hebben nette css gebruikt en geprobeerd zo min mogelijk classes te gebruiken. Daarvoor in de plaats maken we gebruik van selectoren zoals nth of type etc.
+
+## Progressive Webapps
+In Pwa hebben we een serverside app gemaakt en dat hebben we ook gedaan voor de meesterproef. We hebben ook een serverworker proberen te maken maar die hebben we helaas uit moeten zetten omdat we daar niet genoeg tijd voor hadden om te testen. Ook kan je onze pagina gebruiken als een webapp doormiddel van het manifest.
+
+## Browser technologies
+In browser tech leer je dat je pagina helemaal functioneel moet zijn vanuit de core. Daarom is onze pagina helemaal functioneel al zet je de css uit. Maar omdat de app draait op veel clientside Javascript hebben we hier geen tijd voor gehad om het werkend te krijgen zonder.
+
+## Realtime web
+We wouden een socket toevoegen zodat mensen niet op hetzelfde moment konden reserveren maar waren hier helaas niet aan toegekomen.
+
+## Human center design
+We hebben ons in de schoenen van de eindgebruiker gezet en hebben daarom meerdere iteraties gemaakt over de usecase. Wij hebben ook iemand in de transport geïnterviewd voor extra informatie. Hierdoor hebben wij een sterke use case waarop wij onze app gebouwd hebben.
+
 
