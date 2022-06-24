@@ -24,7 +24,7 @@
 - [[Product Biografie Sietse Roos]]
     - [Reflectie op eigen niveau Sietse]()
 - [[Product Biografie Tim de Roller]]
-    - [Reflectie op eigen niveau Tim]()
+    - [Reflectie op eigen niveau Tim](https://github.com/Tomvandenberg11/coding-the-curbs/wiki/Product-Biografie-Tim-de-Roller#reflectie-op-eigen-niveau)
 - [[Product Biografie Tom van den Berg]]
     - [Reflectie op eigen niveau Tom]()
         
